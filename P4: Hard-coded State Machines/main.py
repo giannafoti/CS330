@@ -17,7 +17,7 @@ DECELERATE = 6
 DONE = 7 
 
 # selecting scenario 
-scenario = 2  # can be 1 or 2
+scenario = 1  # can be 1 or 2
 trace = [True, False] [scenario - 1]
 iterations = [100, 1000000][scenario - 1]
 transition_probability = [ 

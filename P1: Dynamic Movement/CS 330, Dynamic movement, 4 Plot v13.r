@@ -17,11 +17,11 @@ animate  <- TRUE #FALSE    # Animate?  TRUE=animate, FALSE=full trajectory only
 # Initialize file paths and names.
 
 if (computer == 1) {
-  work.path     <- "C:/Users/mpetty/Desktop/Working, CS 330/"
-  source.path   <- "C:/Users/mpetty/Desktop/Movement, Dynamic 22S/"
+  work.path     <- "C:/Users/giannafoti/Documents/repos/uah-cs330/P1: Dynamic Movement/"
+  source.path   <- "C:/Users/giannafoti/Documents/repos/uah-cs330/P1: Dynamic Movement/"
 } else {
-  work.path     <- "C:/Users/jpinckard/Desktop/Working, CS 330/"
-  source.path   <- "C:/Users/jpinckard/Desktop/Movement, Dynamic 22S/"
+  work.path     <- "C:/Users/giannafoti/Documents/repos/uah-cs330/P1: Dynamic Movement/"
+  source.path   <- "C:/Users/giannafoti/Documents/repos/uah-cs330/P1: Dynamic Movement/"
 }
 
 trajectory.file <- paste(work.path, "CS 330, Dynamic ", scenario, ", Trajectory data.txt", sep="")

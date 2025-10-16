@@ -17,12 +17,13 @@ warnings <- FALSE    # Display warning messages if unexpected/out of bounds valu
 # Initialize file paths and names.
 
 if (computer == 1) {
-  work.path     <- "C:/Users/mpetty/Desktop/Working, CS 330/"
-  source.path   <- "C:/Users/mpetty/Desktop/Movement, Dynamic 22S/"
+  work.path     <- "/Users/giannafoti/Documents/repos/uah-cs330/P1: Dynamic Movement/"
+  source.path   <- "/Users/giannafoti/Documents/repos/uah-cs330/P1: Dynamic Movement/"
 } else {
-  work.path     <- "C:/Users/jpinckard/Desktop/Working, CS 330/"
-  source.path   <- "C:/Users/jpinckard/Desktop/Movement, Dynamic 22S/"
+  work.path     <- "/Users/giannafoti/Documents/repos/uah-cs330/P1: Dynamic Movement/"
+  source.path   <- "/Users/giannafoti/Documents/repos/uah-cs330/P1: Dynamic Movement/"
 }
+
 
 trajectory.file <- paste(work.path, "CS 330, Dynamic ", scenario, ", Trajectory data.txt", sep="")
 
@@ -34,6 +35,6 @@ source(paste(source.path, "CS 330, Dynamic movement, 2 Initialize v12.r", sep=""
 # Execute movement to generate trajectories; plot trajectories.
 
 source(paste(source.path, "CS 330, Dynamic movement, 3 Move v16.r", sep=""))
-source(paste(source.path, "CS 330, Dynamic movement, 4 Plot v14.r", sep=""))
+source(paste(source.path, "CS 330, Dynamic movement, 4 Plot v13.r", sep=""))
 
 # End of program
